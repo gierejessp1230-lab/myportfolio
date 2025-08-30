@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesus P. Giere - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #0d6efd;
+      --dark: #212529;
+      --light: #f8f9fa;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0; padding: 0;
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { margin: 8px 0; }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+    h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      border-left: 5px solid var(--primary);
+      padding-left: 10px;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      margin: 1rem 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .skills ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      padding: 0;
+      list-style: none;
+    }
+    .skills li {
+      background: var(--light);
+      padding: 10px;
+      border-radius: 6px;
+    }
+    /* Timeline */
+    .timeline {
+      position: relative;
+      margin-left: 20px;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--primary);
+    }
+    .timeline-item {
+      position: relative;
+      margin: 20px 0;
+      padding-left: 40px;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 18px;
+      height: 18px;
+      background: var(--primary);
+      border-radius: 50%;
+    }
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    footer a { color: #ffc107; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Jesus P. Giere</h1>
+  <p>💻 IT Specialist | 🛒 E-commerce Product Lister | 🌐 Web Developer</p>
+  <p><i class="fas fa-envelope"></i> gierejessp1230@gmail.com | <i class="fas fa-phone"></i> +63 977 042 8709</p>
+  <p><i class="fas fa-map-marker-alt"></i> Cavite, Philippines</p>
+</header>
+
+<section id="about" class="card">
+  <h2>About Me</h2>
+  <p>I am an IT Specialist and E-commerce Virtual Assistant with strong experience in product listing, IT systems management, and web development. I help businesses streamline technology processes, optimize online stores, and deliver reliable IT support solutions.</p>
+</section>
+
+<section id="experience" class="card">
+  <h2>Experience</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>Product Lister (Freelance)</h3>
+      <p><em>Remote | Jul 2022 – Present</em></p>
+      <ul>
+        <li>Listed products on Shopify, WooCommerce, Shopee, Lazada</li>
+        <li>SEO-optimized product titles & descriptions</li>
+        <li>Managed collections, pricing, and inventory</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <h3>IT Specialist – 3J Courier Services</h3>
+      <p><em>Philippines | Apr 2019 – Jun 2022</em></p>
+      <ul>
+        <li>Provided IT support for 150+ users</li>
+        <li>Administered Windows OS, MS 365, networking</li>
+        <li>Managed 500+ IT assets with 99% accuracy</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <h3>IT Officer – UOB Kay Hian Pte Ltd.</h3>
+      <p><em>Singapore | Nov 2018 – Mar 2019</em></p>
+      <ul>
+        <li>Maintained 30+ servers with 99.95% uptime</li>
+        <li>Implemented security & backup strategies</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <h3>IT Executive – Sin Heng Chan Pte Ltd.</h3>
+      <p><em>Singapore | 2011 – 2018</em></p>
+      <ul>
+        <li>Developed websites & portals (HTML, PHP, MySQL)</li>
+        <li>Supported 300+ users with 90% first-call resolution</li>
+        <li>Deployed POS systems & CCTV for 50+ retail stores</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="card skills">
+  <h2>Skills</h2>
+  <ul>
+    <li><i class="fas fa-cart-shopping"></i> E-commerce Product Listing</li>
+    <li><i class="fas fa-desktop"></i> IT Support (Tier 1 & 2)</li>
+    <li><i class="fas fa-network-wired"></i> Networking & Infrastructure</li>
+    <li><i class="fas fa-server"></i> Active Directory & Windows Server</li>
+    <li><i class="fas fa-code"></i> Web Dev (HTML, PHP, JS, MySQL)</li>
+    <li><i class="fas fa-database"></i> Database & Backup Systems</li>
+  </ul>
+</section>
+
+<section id="contact" class="card">
+  <h2>Contact</h2>
+  <p><i class="fas fa-envelope"></i> <a href="mailto:gierejessp1230@gmail.com">gierejessp1230@gmail.com</a></p>
+  <p><i class="fas fa-phone"></i> +63 977 042 8709</p>
+  <p><i class="fas fa-map-marker-alt"></i> Cavite, Philippines</p>
+  <p><i class="fab fa-linkedin"></i> <a href="#">LinkedIn Profile</a></p>
+  <p><i class="fab fa-github"></i> <a href="#">GitHub Portfolio</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Jesus P. Giere | Personal Portfolio | Built with ❤️</p>
+</footer>
+
+</body>
+</html>
